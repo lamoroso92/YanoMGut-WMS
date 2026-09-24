@@ -6,6 +6,10 @@ This repository contains the analysis code supporting a shotgun metagenomic comp
 
 The workflows cover:
 
+- raw-read quality assessment, adapter trimming, quality filtering and removal of host-derived sequences;
+- metagenome co-assembly, assembly-quality assessment, read remapping and feature-abundance quantification;
+- taxonomic identification of assembled contigs and prediction of protein-coding genes;
+- functional annotation of predicted genes, including KEGG ortholog, carbohydrate-active enzyme and predicted carbohydrate-substrate assignments;
 - taxonomic composition, diversity and differential abundance;
 - genus-level microbial correlation networks;
 - functional profiling of KEGG orthologs and metabolic pathways;
@@ -20,7 +24,7 @@ The workflows cover:
 
 ## Data availability
 
-Raw sequencing data are available from the NCBI Sequence Read Archive under BioProject **PRJNA1401690**. Processed abundance tables and statistical results are provided with the associated manuscript as Supplementary Data.
+Sequencing data are available from the NCBI Sequence Read Archive under BioProject **PRJNA1401690**. Processed abundance tables and statistical results are provided with the associated manuscript as Supplementary Data.
 
 ## Citation
 
